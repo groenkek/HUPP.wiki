@@ -1,4 +1,4 @@
-Before you do anything.
+Before you start the gpr, do this:
 
 1. Do you have programming experiences? If yes, read this:
 
